@@ -1,0 +1,25 @@
+{
+    "name": "Michael Johnson",
+    "age": 40,
+    "address": {
+        "street": "Johnson Dam",
+        "city": "Lake Tammyhaven",
+        "state": "Alabama",
+        "zip": "39150"
+    },
+    "contact": {
+        "phone": "381.677.9670x094",
+        "servicePhone": "800975569"
+    },
+    "birthday": "1985-29-04",
+    "ip": "157.234.136.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Other office stage continue record. Marriage cause eight check value clearly.\nSuccessful likely apply other. Season although think decide it energy.",
+        "bio": "Realize court international consumer positive side around. Rich teach scene number else beat."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}

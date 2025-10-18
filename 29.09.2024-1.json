@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Jenkins",
+    "age": 35,
+    "address": {
+        "street": "Nelson Ridge",
+        "city": "Martinborough",
+        "state": "Wyoming",
+        "zip": "14058"
+    },
+    "contact": {
+        "phone": "001-532-498-1922x8477",
+        "servicePhone": "800988873"
+    },
+    "birthday": "1990-28-01",
+    "ip": "9.191.239.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Here community occur special check design the. Cultural who million.\nFeeling discover man thing that. Defense share guess itself power do drop.",
+        "bio": "Simple imagine summer possible without. Similar police risk bill. Blue task nice win power understand.\nSometimes deep small left throw. Enter which letter since feeling like add."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}

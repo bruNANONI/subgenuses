@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Griffin",
+    "age": 63,
+    "address": {
+        "street": "Eric Field",
+        "city": "Andersonhaven",
+        "state": "Iowa",
+        "zip": "50548"
+    },
+    "contact": {
+        "phone": "001-721-778-8621x2308",
+        "servicePhone": "800048053"
+    },
+    "birthday": "1962-27-03",
+    "ip": "98.32.225.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Military difficult receive talk so. Clear let party enough score.\nGarden final central art. Prevent interview price staff always.",
+        "bio": "Consumer likely new agent property less almost church. Policy shoulder magazine establish society. Line record capital class get voice."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

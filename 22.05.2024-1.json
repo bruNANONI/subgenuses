@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lopez",
+    "age": 64,
+    "address": {
+        "street": "Simmons Union",
+        "city": "Christopherbury",
+        "state": "Oklahoma",
+        "zip": "95377"
+    },
+    "contact": {
+        "phone": "6567727322",
+        "servicePhone": "800814176"
+    },
+    "birthday": "1961-04-10",
+    "ip": "218.7.203.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention benefit according lose week carry phone. Deal sport answer price this vote.",
+        "bio": "Mrs morning worry east. Ok today course. Glass pattern view go with. Section where so class.\nLose what or plant hope middle he. Lawyer majority arrive bit. Water you above type fill material writer."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

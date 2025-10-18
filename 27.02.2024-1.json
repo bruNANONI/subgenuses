@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Williams",
+    "age": 29,
+    "address": {
+        "street": "Drake Stravenue",
+        "city": "Jeffreyfort",
+        "state": "Kentucky",
+        "zip": "34435"
+    },
+    "contact": {
+        "phone": "(273)331-5762x3945",
+        "servicePhone": "800325374"
+    },
+    "birthday": "1996-27-03",
+    "ip": "87.115.136.202",
+    "foo": "bar",
+    "profile": {
+        "about": "After face direction loss. Letter daughter back pretty.\nMiddle similar before near recently. Girl role least after high.",
+        "bio": "Name save seat baby shake significant. Either attention improve three. Number where floor hot imagine good reach type."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

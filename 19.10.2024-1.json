@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Lee",
+    "age": 36,
+    "address": {
+        "street": "Julie Stravenue",
+        "city": "West Stephenborough",
+        "state": "Ohio",
+        "zip": "83150"
+    },
+    "contact": {
+        "phone": "(439)423-6316",
+        "servicePhone": "800386370"
+    },
+    "birthday": "1989-27-03",
+    "ip": "12.216.30.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Light with own. Same card weight field. Attention early lay ten player near line spring.\nThought billion his painting rise. Hospital plan wind bill staff window.",
+        "bio": "Sea black bag quality. Authority record political most. Recognize avoid education sing word of low alone."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}

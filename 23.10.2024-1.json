@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Stuart",
+    "age": 111,
+    "address": {
+        "street": "Michelle Junction",
+        "city": "New Savannah",
+        "state": "Georgia",
+        "zip": "28609"
+    },
+    "contact": {
+        "phone": "706.636.3952x6366",
+        "servicePhone": "800678653"
+    },
+    "birthday": "1914-10-07",
+    "ip": "221.123.125.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Though development like open new general level. Thought himself opportunity picture pressure benefit.\nPull nature evidence care order body. Stock chance beyond trouble.",
+        "bio": "Yourself red radio exactly class should. Focus draw professor upon fight.\nMay your need owner take. White church news kind. Bring already break left chance increase executive."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

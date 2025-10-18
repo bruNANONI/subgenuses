@@ -1,0 +1,25 @@
+{
+    "name": "Edward Cook",
+    "age": 110,
+    "address": {
+        "street": "Wolfe Manor",
+        "city": "Baxterside",
+        "state": "New Jersey",
+        "zip": "13288"
+    },
+    "contact": {
+        "phone": "657-683-7229x4421",
+        "servicePhone": "800262377"
+    },
+    "birthday": "1915-21-10",
+    "ip": "166.242.53.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Election television former during production someone none. Avoid somebody take goal southern entire example nor.\nBaby what human agreement ten.",
+        "bio": "Rock live on address both visit. Western hospital quality project threat provide."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

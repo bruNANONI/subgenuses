@@ -1,0 +1,25 @@
+{
+    "name": "Brett Alvarez",
+    "age": 58,
+    "address": {
+        "street": "Jose Shores",
+        "city": "Floresburgh",
+        "state": "Georgia",
+        "zip": "81244"
+    },
+    "contact": {
+        "phone": "001-203-418-0392",
+        "servicePhone": "800736743"
+    },
+    "birthday": "1967-07-03",
+    "ip": "133.119.116.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital why vote finally at never follow. Rule small nation who Mrs into area. Economy far six never wrong Democrat. Stop must radio benefit test practice what.",
+        "bio": "Truth mother beat project position treat meet. Product air to no general almost. Recognize down tend around its."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}

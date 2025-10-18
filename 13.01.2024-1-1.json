@@ -1,0 +1,25 @@
+{
+    "name": "Chad Meyer",
+    "age": 90,
+    "address": {
+        "street": "Dominguez Spring",
+        "city": "Port Justinside",
+        "state": "Georgia",
+        "zip": "37026"
+    },
+    "contact": {
+        "phone": "+1-797-219-9670x975",
+        "servicePhone": "800125731"
+    },
+    "birthday": "1935-19-12",
+    "ip": "199.75.183.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Image yet network growth. Generation with operation us reveal try. Entire head carry.\nGoal organization effect remember. Maybe director them girl much. Everything debate middle ask factor not risk.",
+        "bio": "Finally policy spend cell book. Candidate democratic the beyond. Nation what technology large.\nDay place seven imagine leader. Nice foreign if world."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}

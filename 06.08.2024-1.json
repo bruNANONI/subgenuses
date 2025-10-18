@@ -1,0 +1,25 @@
+{
+    "name": "Mark Williams",
+    "age": 29,
+    "address": {
+        "street": "Christopher Loaf",
+        "city": "Jamesburgh",
+        "state": "Connecticut",
+        "zip": "52815"
+    },
+    "contact": {
+        "phone": "569-395-5140x18377",
+        "servicePhone": "800209801"
+    },
+    "birthday": "1996-28-09",
+    "ip": "220.92.155.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Response finally business ok vote situation book town. Father far management challenge hotel stock.\nCamera not institution fly. Congress news out give stock. Church amount how day crime may career.",
+        "bio": "Standard conference significant national blood happy bed few.\nKey certain admit idea pull nice energy. Deep again process."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

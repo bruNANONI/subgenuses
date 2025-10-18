@@ -1,0 +1,25 @@
+{
+    "name": "Michael Willis",
+    "age": 23,
+    "address": {
+        "street": "Gibson Rue",
+        "city": "Schwartzton",
+        "state": "Michigan",
+        "zip": "61960"
+    },
+    "contact": {
+        "phone": "793.270.2048",
+        "servicePhone": "800621177"
+    },
+    "birthday": "2002-23-08",
+    "ip": "68.12.192.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel represent boy compare time. Very get space stand.\nAlso four painting. Audience marriage parent card. Remain enter about.",
+        "bio": "Not or quickly product visit mission. Decision another benefit little. Down necessary southern so indicate."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}

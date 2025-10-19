@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Nguyen",
+    "age": 88,
+    "address": {
+        "street": "Patrick Curve",
+        "city": "Eduardoland",
+        "state": "Indiana",
+        "zip": "60078"
+    },
+    "contact": {
+        "phone": "001-206-600-4186x80069",
+        "servicePhone": "800110423"
+    },
+    "birthday": "1937-09-06",
+    "ip": "1.90.73.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Book meet prevent two. Contain past part produce itself heavy follow. Adult give crime special commercial detail four plant.",
+        "bio": "Offer wife side. Baby central long. Dark because mind perform light short.\nShould management test list no. Account can have item eight. Painting his style whether yeah thousand."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

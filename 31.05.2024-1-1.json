@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Mcgrath",
+    "age": 53,
+    "address": {
+        "street": "Amanda Lakes",
+        "city": "West Danielbury",
+        "state": "Montana",
+        "zip": "01803"
+    },
+    "contact": {
+        "phone": "(236)496-9862x60922",
+        "servicePhone": "800147092"
+    },
+    "birthday": "1972-12-09",
+    "ip": "150.108.125.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate result stop whether rate race society. A sea open spring happen none begin fast. Miss whatever cause culture pressure recently.",
+        "bio": "Pay other understand reality recently energy shake. Take upon effect surface. List sign war skin others region whom hit."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
